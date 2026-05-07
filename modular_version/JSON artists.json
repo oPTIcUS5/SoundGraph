@@ -1,0 +1,265 @@
+{
+    "items": [
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+            },
+            "followers": {
+                "href": null,
+                "total": 109181121
+            },
+            "genres": [
+                "rap",
+                "hip hop"
+            ],
+            "href": "https://api.spotify.com/v1/artists/7dGJo4pcD2V6oG8kP0tJRR",
+            "id": "7dGJo4pcD2V6oG8kP0tJRR",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5eba00b11c129b27a88fc72f36b",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab67616100005174a00b11c129b27a88fc72f36b",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f178a00b11c129b27a88fc72f36b",
+                    "width": 160
+                }
+            ],
+            "name": "Eminem",
+            "popularity": 91,
+            "type": "artist",
+            "uri": "spotify:artist:7dGJo4pcD2V6oG8kP0tJRR"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
+            },
+            "followers": {
+                "href": null,
+                "total": 59664180
+            },
+            "genres": [],
+            "href": "https://api.spotify.com/v1/artists/53XhwfbYqKCa1cC15pYq2q",
+            "id": "53XhwfbYqKCa1cC15pYq2q",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5ebab47d8dae2b24f5afe7f9d38",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab67616100005174ab47d8dae2b24f5afe7f9d38",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f178ab47d8dae2b24f5afe7f9d38",
+                    "width": 160
+                }
+            ],
+            "name": "Imagine Dragons",
+            "popularity": 87,
+            "type": "artist",
+            "uri": "spotify:artist:53XhwfbYqKCa1cC15pYq2q"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/5AyEXCtu3xnnsTGCo4RVZh"
+            },
+            "followers": {
+                "href": null,
+                "total": 1308678
+            },
+            "genres": [
+                "slowcore",
+                "shoegaze"
+            ],
+            "href": "https://api.spotify.com/v1/artists/5AyEXCtu3xnnsTGCo4RVZh",
+            "id": "5AyEXCtu3xnnsTGCo4RVZh",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5ebcd67bffd1bac79ac28e77d79",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab67616100005174cd67bffd1bac79ac28e77d79",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f178cd67bffd1bac79ac28e77d79",
+                    "width": 160
+                }
+            ],
+            "name": "Duster",
+            "popularity": 64,
+            "type": "artist",
+            "uri": "spotify:artist:5AyEXCtu3xnnsTGCo4RVZh"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+            },
+            "followers": {
+                "href": null,
+                "total": 57074229
+            },
+            "genres": [
+                "classic rock",
+                "rock",
+                "glam rock"
+            ],
+            "href": "https://api.spotify.com/v1/artists/1dfeR4HaWDbWqFHLkxsg1d",
+            "id": "1dfeR4HaWDbWqFHLkxsg1d",
+            "images": [
+                {
+                    "height": 1000,
+                    "url": "https://i.scdn.co/image/ab6772690000c46c47488c35a509d42072c23976",
+                    "width": 1000
+                },
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6772690000dd2247488c35a509d42072c23976",
+                    "width": 640
+                },
+                {
+                    "height": 200,
+                    "url": "https://i.scdn.co/image/ab6772690000bac347488c35a509d42072c23976",
+                    "width": 200
+                },
+                {
+                    "height": 64,
+                    "url": "https://i.scdn.co/image/ab67726900008f7447488c35a509d42072c23976",
+                    "width": 64
+                }
+            ],
+            "name": "Queen",
+            "popularity": 85,
+            "type": "artist",
+            "uri": "spotify:artist:1dfeR4HaWDbWqFHLkxsg1d"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+            },
+            "followers": {
+                "href": null,
+                "total": 63655162
+            },
+            "genres": [],
+            "href": "https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU",
+            "id": "4gzpq5DPGxSnKTe4SA8HAU",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5eb1ba8fc5f5c73e7e9313cc6eb",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab676161000051741ba8fc5f5c73e7e9313cc6eb",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb",
+                    "width": 160
+                }
+            ],
+            "name": "Coldplay",
+            "popularity": 90,
+            "type": "artist",
+            "uri": "spotify:artist:4gzpq5DPGxSnKTe4SA8HAU"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB"
+            },
+            "followers": {
+                "href": null,
+                "total": 34187642
+            },
+            "genres": [
+                "metal",
+                "thrash metal",
+                "rock",
+                "heavy metal",
+                "hard rock"
+            ],
+            "href": "https://api.spotify.com/v1/artists/2ye2Wgw4gimLv2eAKyk1NB",
+            "id": "2ye2Wgw4gimLv2eAKyk1NB",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5eb69ca98dd3083f1082d740e44",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab6761610000517469ca98dd3083f1082d740e44",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f17869ca98dd3083f1082d740e44",
+                    "width": 160
+                }
+            ],
+            "name": "Metallica",
+            "popularity": 84,
+            "type": "artist",
+            "uri": "spotify:artist:2ye2Wgw4gimLv2eAKyk1NB"
+        },
+        {
+            "external_urls": {
+                "spotify": "https://open.spotify.com/artist/4mN0qcMxWX8oToqfDPM5yV"
+            },
+            "followers": {
+                "href": null,
+                "total": 12227684
+            },
+            "genres": [
+                "bolero",
+                "bacardi"
+            ],
+            "href": "https://api.spotify.com/v1/artists/4mN0qcMxWX8oToqfDPM5yV",
+            "id": "4mN0qcMxWX8oToqfDPM5yV",
+            "images": [
+                {
+                    "height": 640,
+                    "url": "https://i.scdn.co/image/ab6761610000e5eb0c387e6ddb399d55a8e51341",
+                    "width": 640
+                },
+                {
+                    "height": 320,
+                    "url": "https://i.scdn.co/image/ab676161000051740c387e6ddb399d55a8e51341",
+                    "width": 320
+                },
+                {
+                    "height": 160,
+                    "url": "https://i.scdn.co/image/ab6761610000f1780c387e6ddb399d55a8e51341",
+                    "width": 160
+                }
+            ],
+            "name": "José José",
+            "popularity": 80,
+            "type": "artist",
+            "uri": "spotify:artist:4mN0qcMxWX8oToqfDPM5yV"
+        }
+    ],
+    "total": 45,
+    "limit": 7,
+    "offset": 0,
+    "href": "https://api.spotify.com/v1/me/top/artists?offset=0&limit=7&time_range=medium_term",
+    "next": "https://api.spotify.com/v1/me/top/artists?offset=7&limit=7&time_range=medium_term",
+    "previous": null
+}
