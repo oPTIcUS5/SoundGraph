@@ -5,24 +5,49 @@ Objects (classes)
 import os
 from dotenv import load_dotenv
 
+#new importations
+import json
+import shutil
+import spotipy
+from spotipy.oauth2 import SpotifyOAuth
+from spotipy.oauth2 import SpotifyClientCredentials
+import matplotlib.pyplot as plt
+import numpy as np
+from colorama import Fore, Style
+
 load_dotenv()
 
-id_client = os.getenv('ID_CLIENT')
-client_secret = os.getenv('CLIENT_SECRET')
-
-print(f"the id_client is: {id_client} and the client_secret = {client_secret}")
 
 class SpotifyCLIENT():
 
-    def __init__(self, id_client, client_secret):
+    def __init__(self, id_client, secret_client, uri):
         self.id_client = id_client
-        self.client_secret = client_secret
+        self.client_secret = secret_client
+        self.uri = uri
     
-    def get_top_artists(self, json_top_artists, limit):
-        self.json_top_artists = json_top_artists
-        self.limit = limit
+    def getTopArtistsJSON(self, limit=7):
+        """
+        Function that returns a JSON
+        """
 
-    def get_top_tracks(self, json_top_tracks, limit):
-        self.json_top_tracks = json_top_tracks
-        self.limit = limit
+        sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
+            client_id=self.id_client,
+            client_secret=self.client_secret,
+            redirect_uri=self.uri,
+            scope="user-top-read"
+        ))
+
+        results_artists = sp.current_user_top_artists(limit=limit)
+
+        return results_artists
+    
+
+    def getTopTracksJSON(self, limit=7):
+        """"
+        returns the top-tracks-JSON
+        """
+
+        pass
+
+
     
