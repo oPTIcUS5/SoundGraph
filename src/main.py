@@ -1,0 +1,53 @@
+"""
+main file
+"""
+
+import os
+from Objects import SpotifyCLIENT
+from dotenv import load_dotenv
+from FilesSaver import FileStream
+
+load_dotenv
+
+id_client = os.getenv('ID_CLIENT')
+client_secret = os.getenv('CLIENT_SECRET')
+limit = os.getenv('LIMIT')
+uri = os.getenv('URI')
+
+print(f"id: {id_client}")
+print(f"secret client: {client_secret}")
+print(f"uri: {uri}")
+
+print("ready...")
+
+def main():
+    """
+    main
+    """
+
+    diccionario = {
+        "nombre" : "Axel Ivan",
+        "apellido" : "Verastegui Patino",
+        "edad" : 19,
+        "amigos" : ["Farouk", "Alyson", "Jaime", "Tavo", "Luis"],
+        "padres" : {
+                "padre" : {
+                    "nombre" : "Milton"
+                },
+                "madre" : {
+                    "nombre" : "Veronica"
+                }
+            }
+    }
+
+    spotify_client = SpotifyCLIENT(id_client, client_secret, uri)
+    controller = FileStream()
+
+    topArtistsJSON = spotify_client.getTopArtistsJSON(3)
+
+    controller.saveJSONFile(topArtistsJSON, "topArtistsJSON")
+    controller.saveTopArtists(topArtistsJSON)
+
+
+if __name__ == "__main__":
+    main()
