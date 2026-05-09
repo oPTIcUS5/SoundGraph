@@ -41,13 +41,10 @@ class SpotifyCLIENT():
 
         return results_artists
     
-
+    
     def getTopTracksJSON(self, limit=7):
         """"
         returns the top-tracks-JSON
         """
 
-        pass
-
-
-    
+        pass    
