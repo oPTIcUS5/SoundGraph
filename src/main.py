@@ -43,10 +43,13 @@ def main():
     spotify_client = SpotifyCLIENT(id_client, client_secret, uri)
     controller = FileStream()
 
-    topArtistsJSON = spotify_client.getTopArtistsJSON(3)
+    topArtistsJSON = spotify_client.getTopArtistsJSON(2)
+    topTracksJSON = spotify_client.getTopTracksJSON(2)
 
     controller.saveJSONFile(topArtistsJSON, "topArtistsJSON")
     controller.saveTopArtists(topArtistsJSON)
+
+    controller.saveJSONFile(topTracksJSON, "topTracksJSON")
 
 
 if __name__ == "__main__":

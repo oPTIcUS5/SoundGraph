@@ -47,4 +47,14 @@ class SpotifyCLIENT():
         returns the top-tracks-JSON
         """
 
-        pass    
+        sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
+            client_id=self.id_client,
+            client_secret=self.client_secret,
+            redirect_uri=self.uri,
+            scope="user-top-read"
+        ))
+
+        results_tracks = sp.current_user_top_tracks(limit=limit)
+
+        return results_tracks
+    

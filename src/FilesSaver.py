@@ -21,7 +21,7 @@ class FileStream:
             json_results = json.dumps(json_file, indent=4, ensure_ascii=True)
             file.write(json_results)
 
-            print(Fore.LIGHTGREEN_EX + f"File {name_file} saved succesfully..." + Style.RESET_ALL)
+            print(Fore.LIGHTGREEN_EX + f"\nFile {name_file} saved succesfully..." + Style.RESET_ALL)
 
 
     def saveTopArtists(self, jsonArtists):
@@ -29,10 +29,17 @@ class FileStream:
         jsonArtsts --> json
         """
 
-        with open("top Artists.txt", "w", encoding="UTF-8") as file:
-            for item in jsonArtists['items']:
-                print(item['name'])
-                file.write(f"{item['name']}\n")
-            
-            print("saved txt")
+        artist_list = []
 
+        for item in jsonArtists['items']:
+            artist_list.append(item['name'])
+
+        with open("top Artists.txt", "w", encoding="UTF-8") as file:
+
+            for i, artist in enumerate(artist_list, 1):
+                file.write(f"{i} = {artist}\n")
+            
+            print(Fore.CYAN + "saved txt" + Style.RESET_ALL)
+
+        del artist_list #to save memory     
+            
