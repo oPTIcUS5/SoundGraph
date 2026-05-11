@@ -1,0 +1,4 @@
+this JSONs are just an example of the "shape"
+that the spotify API returns the JSONs
+
+the limit is 2, for simpicity
