@@ -3,3 +3,4 @@ __pycache__
 .cache
 *txt
 *json
+.DS_Store
