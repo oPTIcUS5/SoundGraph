@@ -6,6 +6,7 @@ import os
 from Objects import SpotifyCLIENT
 from dotenv import load_dotenv
 from FilesSaver import FileStream
+from OSstreaming import OSstream
 
 load_dotenv
 
@@ -42,6 +43,7 @@ def main():
 
     spotify_client = SpotifyCLIENT(id_client, client_secret, uri)
     controller = FileStream()
+    operative = OSstream()
 
     topArtistsJSON = spotify_client.getTopArtistsJSON(2)
     topTracksJSON = spotify_client.getTopTracksJSON(2)
@@ -50,6 +52,12 @@ def main():
     controller.saveTopArtists(topArtistsJSON)
 
     controller.saveJSONFile(topTracksJSON, "topTracksJSON")
+
+    controller.saveArtistsIDs(topArtistsJSON)
+    controller.saveArtistsGenres(topArtistsJSON)
+
+    operative.createROOT("JSONs")
+    operative.createBRANCHS("JSONs")
 
 
 if __name__ == "__main__":
