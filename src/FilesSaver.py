@@ -4,6 +4,7 @@ Saver files
 
 import json
 from colorama import Fore, Style
+from Objects import SpotifyCLIENT
 
 class FileStream:
 
@@ -62,6 +63,8 @@ class FileStream:
 
         with open(name_file, "w", encoding="UTF-8") as file:
             file.write(jsonIDs)
+
+
     
     def saveArtistsGenres(self, jsonArtist, name_file="artistsGenres.json"):
         """
@@ -82,4 +85,48 @@ class FileStream:
 
             print(Fore.GREEN + f"json: {name_file} saved..." + Style.RESET_ALL)
 
+    
+    def getIDsList(self):
+        """
+        artistsIDS --> dict: key(name) : value(id)
+        """
+
+        ids = []
+
+        try:
+            with open("ID_ARTISTS.json", "r", encoding="UTF-8") as archivo:
+                jsonIDS = json.load(archivo)
             
+            for value in jsonIDS.values():
+                ids.append(value)
+            
+        except FileNotFoundError:
+            print("archivo inexistente")
+        
+        finally:
+            return ids
+    
+
+    def saveArtistJSON(self, jsonArtist):
+        """
+        ids_list --> list
+        """
+
+        with open("Top Artist.json", "w", encoding="UTF-8") as file:
+            jsonString = json.dumps(jsonArtist, indent=4, ensure_ascii=True)
+
+            file.write(jsonString)
+
+            print("Top Artist.json saved...")
+
+    def saveTopTracksArtist(self, jsonArtist):
+        """
+        jsonArtist --> json
+        """
+
+        with open("Top Tracks Artist.json", "w", encoding="UTF-8") as file:
+            jsonString = json.dumps(jsonArtist, indent=4, ensure_ascii=True)
+
+            file.write(jsonString)
+
+            print("Top Tracks Artist.json saved...")
