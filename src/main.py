@@ -60,5 +60,14 @@ def main():
     operative.createBRANCHS("JSONs")
 
 
+    listaIDs = controller.getIDsList()
+
+    if len(listaIDs) > 0:
+        jsonArtist = spotify_client.getArtistJSON(listaIDs[0])
+        jsonTopArtist = spotify_client.getArtistTopTracksJSON(listaIDs[0])
+
+        controller.saveArtistJSON(jsonArtist)
+        controller.saveTopTracksArtist(jsonTopArtist)
+
 if __name__ == "__main__":
     main()
