@@ -17,7 +17,6 @@ from colorama import Fore, Style
 
 load_dotenv()
 
-
 class SpotifyCLIENT():
 
     def __init__(self, id_client, secret_client, uri):
@@ -58,3 +57,33 @@ class SpotifyCLIENT():
 
         return results_tracks
     
+
+    def getArtistJSON(self, artistID):
+        """
+        artist ID --> id from the artists
+        """
+
+        sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
+            client_id=self.id_client,
+            client_secret=self.client_secret,
+            redirect_uri=self.uri,
+        ))
+
+        artistJSON = sp.artist(artistID)
+        return artistJSON
+    
+
+    def getArtistTopTracksJSON(self, artistID):
+        """
+        artist ID --> id from the artists
+        """
+
+        sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
+            client_id=self.id_client,
+            client_secret=self.client_secret,
+            redirect_uri=self.uri,
+        ))
+
+        artistJSON = sp.artist_top_tracks(artistID, "US")
+
+        return artistJSON        
