@@ -45,8 +45,14 @@ def main():
     controller = FileStream()
     operative = OSstream()
 
-    topArtistsJSON = spotify_client.getTopArtistsJSON(2)
-    topTracksJSON = spotify_client.getTopTracksJSON(2)
+    limit_artists = int(input("limit artists: "))
+    limit_tracks = int(input("limit tracks: "))
+
+    topArtistsJSON = spotify_client.getTopArtistsJSON(limit_artists)
+    topTracksJSON = spotify_client.getTopTracksJSON(limit_tracks)
+
+    name_artist_json = str(input("name topArtistsJSON: "))
+    name_tracks_json = str(input("top tracks json (file name): "))
 
     controller.saveJSONFile(topArtistsJSON, "topArtistsJSON")
     controller.saveTopArtists(topArtistsJSON)
@@ -68,6 +74,9 @@ def main():
 
         controller.saveArtistJSON(jsonArtist)
         controller.saveTopTracksArtist(jsonTopArtist)
+
+
+    controller.saveTopTracks(topTracksJSON)
 
 if __name__ == "__main__":
     main()
