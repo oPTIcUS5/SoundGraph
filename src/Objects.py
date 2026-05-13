@@ -23,7 +23,8 @@ class SpotifyCLIENT():
         self.id_client = id_client
         self.client_secret = secret_client
         self.uri = uri
-    
+
+    # user methods    
     def getTopArtistsJSON(self, limit=7):
         """
         Function that returns a JSON
@@ -58,6 +59,7 @@ class SpotifyCLIENT():
         return results_tracks
     
 
+    # public methods
     def getArtistJSON(self, artistID):
         """
         artist ID --> id from the artists
