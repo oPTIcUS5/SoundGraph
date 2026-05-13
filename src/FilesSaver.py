@@ -64,8 +64,6 @@ class FileStream:
         with open(name_file, "w", encoding="UTF-8") as file:
             file.write(jsonIDs)
 
-
-    
     def saveArtistsGenres(self, jsonArtist, name_file="artistsGenres.json"):
         """
         jsonArtist --> json
@@ -130,3 +128,20 @@ class FileStream:
             file.write(jsonString)
 
             print("Top Tracks Artist.json saved...")
+    
+
+    def saveTopTracks(self, jsonTopTracks, name_file="top tracks"):
+        """
+        jsonTopTracks --> user top tracks
+        """
+
+        artistsList = []
+
+        for item in jsonTopTracks['items']:
+            artistsList.append(item['name'])
+
+        with open(f"{name_file}.txt", "w", encoding="UTF-8") as archivo:
+            for i, artist in enumerate(artistsList, 1):
+                archivo.write(f"{i}. {artist}\n")
+            
+        print(f"{name_file} saved...")
