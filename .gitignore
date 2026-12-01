@@ -1,7 +1,15 @@
 .env
 __pycache__
-.cache
+.cache*
 *txt
 *json
 .DS_Store
 experimentals/
+.env
+.venv/
+*.db
+instance/
+__pycache__/
+*.pyc
+data/private/
+uploads/
