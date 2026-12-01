@@ -2,7 +2,7 @@
 Our server
 """
 
-from flask import Flask
+from flask import Flask, jsonify
 
 app = Flask(__name__)
 
@@ -21,6 +21,25 @@ def get_tracks():
 @app.route("/graph", methods=['GET'])
 def view_graph():
     return "Here is your ghraph"
+
+# example
+@app.route("/api/example", methods=['GET'])
+def example():
+
+    data = {
+        "name": "SoundGraph",
+        "version": "0.1.0",
+        "status": "online"
+    }
+
+    return jsonify(data), 200
+
+@app.route("/api/artist/<artist_id>")
+def get_artist(artist_id):
+
+    return jsonify({
+        "requested_artist": artist_id
+    })
 
 if __name__ == "__main__":
     app.run()
